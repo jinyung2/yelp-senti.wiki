@@ -8,6 +8,9 @@ https://dzone.com/articles/calculating-tf-idf-with-apache-spark
 ### KNN from scratch info:
 https://blog.sparker0i.me/spark-machine-learning-knn/
 
+### Cosine Similarity info:
+https://paulminogue.com/index.php/2019/09/29/introduction-to-cosine-similarity/
+
 ### Yelp Open Dataset (warning: beeeg files):
 https://www.yelp.com/dataset
 
