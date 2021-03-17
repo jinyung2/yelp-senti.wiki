@@ -17,3 +17,6 @@ https://www.yelp.com/dataset
 ### Stop Words Data
 https://gist.github.com/sebleier/554280
 
+### TF-IDF Calculations
+https://towardsdatascience.com/tf-term-frequency-idf-inverse-document-frequency-from-scratch-in-python-6c2b61b78558
+
