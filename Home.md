@@ -14,3 +14,6 @@ https://paulminogue.com/index.php/2019/09/29/introduction-to-cosine-similarity/
 ### Yelp Open Dataset (warning: beeeg files):
 https://www.yelp.com/dataset
 
+### Stop Words Data
+https://gist.github.com/sebleier/554280
+
